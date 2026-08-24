@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/Card';
 import { mockReservoirs } from '../data/mockData';
 import { Search, Filter, ArrowUp, ArrowDown, Minus } from 'lucide-react';

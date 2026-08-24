@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Card, CardContent } from '../components/ui/Card';
 import { mockAlerts } from '../data/mockData';
 import { AlertTriangle, AlertCircle, Info, Search, Filter } from 'lucide-react';

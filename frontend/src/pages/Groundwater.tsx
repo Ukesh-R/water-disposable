@@ -88,7 +88,7 @@ export default function Groundwater() {
                   <YAxis stroke="#9ca3af" fontSize={12} tickLine={false} axisLine={false} />
                   <Tooltip 
                     cursor={{fill: 'transparent'}}
-                    formatter={(value: number) => [`${value}%`, 'Level']}
+                    formatter={(value: any) => [`${value}%`, 'Level']}
                     labelFormatter={(label) => mockStates.find(s => s.id === label)?.name || label}
                   />
                   <Bar 

@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/Card';
 import { mockStates } from '../data/mockData';
 import { CloudRain, Sun, Cloud, AlertCircle } from 'lucide-react';
